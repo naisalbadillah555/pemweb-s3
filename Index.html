@@ -1,1 +1,673 @@
+<!DOCTYPE html>
+<html>
 
+<head>
+
+    <title>Klinik Sehat A8</title>
+
+    <style>
+
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #f2f7f7;
+        }
+
+        header {
+            background-color: #008073;
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+
+        nav {
+            background-color: #005f5f;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 15px;
+        }
+
+        nav a:hover {
+            color: yellow;
+        }
+
+        section {
+            padding: 30px;
+        }
+
+        h2 {
+            text-align: center;
+            color: #008080;
+        }
+
+        .dokter {
+            background-color: white;
+            margin: 15px auto;
+            padding: 20px;
+            max-width: 600px;
+            border-radius: 10px;
+            box-shadow: 0 2px 6px gray;
+        }
+
+        .dokter h3 {
+            color: #008080;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            background-color: white;
+        }
+
+        th {
+            background-color: #008080;
+            color: white;
+        }
+
+        th, td {
+            border: 1px solid #cccccc;
+            padding: 12px;
+            text-align: center;
+        }
+
+        tr:hover {
+            background-color: #e8f7f7;
+        }
+
+        /* FORMULIR */
+
+        .formulir {
+            background-color: white;
+            max-width: 600px;
+            margin: auto;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 2px 8px gray;
+        }
+
+        .form-group {
+            margin-bottom: 15px;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 5px;
+            font-weight: bold;
+        }
+
+        .form-group input,
+        .form-group textarea,
+        .form-group select {
+            width: 100%;
+            padding: 10px;
+            box-sizing: border-box;
+            border: 1px solid #aaa;
+            border-radius: 5px;
+        }
+
+        .form-group textarea {
+            height: 100px;
+            resize: none;
+        }
+
+        .tombol {
+            width: 100%;
+            padding: 12px;
+            background-color: #008080;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        .tombol:hover {
+            background-color: #006666;
+        }
+
+        /* KONTAK */
+
+        .kontak {
+            background-color: #008080;
+            color: white;
+            text-align: center;
+        }
+
+        footer {
+            background-color: #004d4d;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+
+    </style>
+
+</head>
+
+
+<body>
+
+
+    <!-- HEADER -->
+
+    <header>
+
+        <h1>🏥 KLINIK SEHAT A8</h1>
+
+        <p>
+            Pelayanan Kesehatan Terpercaya
+        </p>
+
+    </header>
+
+
+    <!-- MENU -->
+
+    <nav>
+
+        <a href="#beranda">Beranda</a>
+
+        <a href="#tentang">Tentang</a>
+
+        <a href="#dokter">Dokter</a>
+
+        <a href="#jadwal">Jadwal</a>
+
+        <a href="#layanan">Layanan</a>
+
+        <a href="#pendaftaran">
+            Pendaftaran
+        </a>
+
+        <a href="#kontak">Kontak</a>
+
+    </nav>
+
+
+    <!-- BERANDA -->
+
+    <section id="beranda">
+
+        <h2>Selamat Datang</h2>
+
+        <p style="text-align: center;">
+
+            Selamat datang di website
+            Klinik Sehat A8.
+
+            Kami memberikan pelayanan kesehatan
+            yang nyaman dan terpercaya.
+
+        </p>
+
+    </section>
+
+
+    <!-- TENTANG -->
+
+    <section id="tentang">
+
+        <h2>Tentang Klinik</h2>
+
+        <p>
+
+            Klinik Sehat A8 adalah klinik yang menyediakan
+            berbagai pelayanan kesehatan untuk masyarakat.
+
+            Kami memiliki dokter dan tenaga medis yang
+            siap melayani pasien.
+
+        </p>
+
+    </section>
+
+
+    <!-- DOKTER -->
+
+    <section id="dokter">
+
+        <h2>Nama Dokter</h2>
+
+
+        <div class="dokter">
+
+            <h3>
+                dr. Naisal Ba'dillah
+            </h3>
+
+            <p>
+                <b>Spesialis:</b>
+                Dokter Umum
+            </p>
+
+            <p>
+                <b>Pengalaman:</b>
+                5 Tahun
+            </p>
+
+            <p>
+                <b>Hari Praktik:</b>
+                Senin - Jumat
+            </p>
+
+        </div>
+
+
+        <div class="dokter">
+
+            <h3>
+                dr. Dzakwan
+            </h3>
+
+            <p>
+                <b>Spesialis:</b>
+                Dokter Anak
+            </p>
+
+            <p>
+                <b>Pengalaman:</b>
+                7 Tahun
+            </p>
+
+            <p>
+                <b>Hari Praktik:</b>
+                Senin - Sabtu
+            </p>
+
+        </div>
+
+
+        <div class="dokter">
+
+            <h3>
+                dr. Afdal
+            </h3>
+
+            <p>
+                <b>Spesialis:</b>
+                Dokter Gigi
+            </p>
+
+            <p>
+                <b>Pengalaman:</b>
+                6 Tahun
+            </p>
+
+            <p>
+                <b>Hari Praktik:</b>
+                Selasa - Sabtu
+            </p>
+
+        </div>
+
+
+        <div class="dokter">
+
+            <h3>
+                dr. Maikel
+            </h3>
+
+            <p>
+                <b>Spesialis:</b>
+                Dokter Psikologi
+            </p>
+
+            <p>
+                <b>Pengalaman:</b>
+                20 Tahun
+            </p>
+
+            <p>
+                <b>Hari Praktik:</b>
+                Setiap Hari
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- JADWAL DOKTER -->
+
+    <section id="jadwal">
+
+        <h2>Jadwal Dokter</h2>
+
+        <table>
+
+            <tr>
+
+                <th>Nama Dokter</th>
+
+                <th>Spesialis</th>
+
+                <th>Hari</th>
+
+                <th>Jam Masuk</th>
+
+                <th>Jam Keluar</th>
+
+            </tr>
+
+
+            <tr>
+
+                <td>
+                    dr. Naisal Ba'dillah
+                </td>
+
+                <td>
+                    Dokter Umum
+                </td>
+
+                <td>
+                    Senin - Jumat
+                </td>
+
+                <td>
+                    08:00
+                </td>
+
+                <td>
+                    14:00
+                </td>
+
+            </tr>
+
+
+            <tr>
+
+                <td>
+                    dr. Dzakwan
+                </td>
+
+                <td>
+                    Dokter Anak
+                </td>
+
+                <td>
+                    Senin - Sabtu
+                </td>
+
+                <td>
+                    09:00
+                </td>
+
+                <td>
+                    15:00
+                </td>
+
+            </tr>
+
+
+            <tr>
+
+                <td>
+                    dr. Afdal
+                </td>
+
+                <td>
+                    Dokter Gigi
+                </td>
+
+                <td>
+                    Selasa - Sabtu
+                </td>
+
+                <td>
+                    10:00
+                </td>
+
+                <td>
+                    16:00
+                </td>
+
+            </tr>
+
+
+            <tr>
+
+                <td>
+                    dr. Maikel
+                </td>
+
+                <td>
+                    Dokter Psikologi
+                </td>
+
+                <td>
+                    Setiap Hari
+                </td>
+
+                <td>
+                    09:20
+                </td>
+
+                <td>
+                    16:00
+                </td>
+
+            </tr>
+
+        </table>
+
+    </section>
+
+
+    <!-- LAYANAN -->
+
+    <section id="layanan">
+
+        <h2>Layanan Klinik</h2>
+
+        <ul>
+
+            <li>
+                Pemeriksaan Umum
+            </li>
+
+            <li>
+                Perawatan Gigi
+            </li>
+
+            <li>
+                Pemeriksaan Anak
+            </li>
+
+            <li>
+                Pemeriksaan Psikologi
+            </li>
+
+            <li>
+                Vaksinasi
+            </li>
+
+            <li>
+                Apotek
+            </li>
+
+        </ul>
+
+    </section>
+
+
+    <!-- FORMULIR PENDAFTARAN -->
+
+    <section id="pendaftaran">
+
+        <h2>
+            Formulir Pendaftaran Pasien
+        </h2>
+
+
+        <div class="formulir">
+
+            <form>
+
+
+                <!-- NAMA -->
+
+                <div class="form-group">
+
+                    <label for="nama">
+                        Nama Lengkap
+                    </label>
+
+                    <input
+                        type="text"
+                        id="nama"
+                        name="nama"
+                        placeholder="Masukkan nama lengkap"
+                        required
+                    >
+
+                </div>
+
+
+                <!-- ALAMAT -->
+
+                <div class="form-group">
+
+                    <label for="alamat">
+                        Alamat
+                    </label>
+
+                    <textarea
+                        id="alamat"
+                        name="alamat"
+                        placeholder="Masukkan alamat lengkap"
+                        required
+                    ></textarea>
+
+                </div>
+
+
+                <!-- KELUHAN -->
+
+                <div class="form-group">
+
+                    <label for="keluhan">
+                        Keluhan
+                    </label>
+
+                    <textarea
+                        id="keluhan"
+                        name="keluhan"
+                        placeholder="Tuliskan keluhan Anda"
+                        required
+                    ></textarea>
+
+                </div>
+
+
+                <!-- DOKTER -->
+
+                <div class="form-group">
+
+                    <label for="dokter-pilihan">
+                        Pilih Dokter
+                    </label>
+
+                    <select
+                        id="dokter-pilihan"
+                        name="dokter"
+                        required
+                    >
+
+                        <option value="">
+                            -- Pilih Dokter --
+                        </option>
+
+                        <option value="Naisal">
+                            dr. Naisal Ba'dillah
+                        </option>
+
+                        <option value="Dzakwan">
+                            dr. Dzakwan
+                        </option>
+
+                        <option value="Afdal">
+                            dr. Afdal
+                        </option>
+
+                        <option value="Maikel">
+                            dr. Maikel
+                        </option>
+
+                    </select>
+
+                </div>
+
+
+                <!-- TOMBOL -->
+
+                <button
+                    type="submit"
+                    class="tombol"
+                >
+
+                    Daftar Sekarang
+
+                </button>
+
+
+            </form>
+
+        </div>
+
+    </section>
+
+
+    <!-- KONTAK -->
+
+    <section
+        class="kontak"
+        id="kontak"
+    >
+
+        <h2 style="color: white;">
+
+            Kontak Klinik
+
+        </h2>
+
+        <p>
+            📍 Jl. Pagutan, Kec. Mataram No. 10
+        </p>
+
+        <p>
+            📞 081332982574
+        </p>
+
+        <p>
+            📞 085191592894
+        </p>
+
+        <p>
+            📧 klinikSehatA8@gmail.com
+        </p>
+
+    </section>
+
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <p>
+
+            &copy; 2026 Klinik Sehat A8
+
+        </p>
+
+    </footer>
+
+
+</body>
+
+      </html>
